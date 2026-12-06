@@ -1,0 +1,20 @@
+{
+  "name": "matrice_inference",
+  "package": "matrice_inference",
+  "version": "1.0.0",
+  "title": "مكتبة matrice_inference — مكتبة matrice_inference للغة APL للغة APL",
+  "description": "مكتبة matrice_inference للغة APL. كلمات عربية للغة APL تلف حزمة matrice_inference.",
+  "entry": "matrice_inference_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "matrice_inference"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "matrice_inference"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-matrice_inference"
+}
