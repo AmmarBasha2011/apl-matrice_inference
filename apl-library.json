@@ -3,7 +3,7 @@
  "package": "matrice_inference",
  "version": "1.0.0",
  "title": "مكتبة matrice_inference للغة APL",
- "description": "مكتبة matrice_inference للغة APL. كلمات عربية للغة APL تلف حزمة matrice_inference.",
+ "description": "أدوات استنتاج مشتركة لخدمات Matrice بأسماء عربية: تجمّع المنتجين غير المتزامن.",
  "entry": "matrice_inference_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
